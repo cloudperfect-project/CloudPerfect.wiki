@@ -28,4 +28,7 @@ In order to set the working directory in Octave to target the downloaded bundle,
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/setworkingdir.png?raw=true)
 
 Following this, the Model Creator tool can be launched through the Octave UI with the following command:
-* modelcreator.m
+* modelcreator
+
+and the result should be:
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/launch.png?raw=true)
