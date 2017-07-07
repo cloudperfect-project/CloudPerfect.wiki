@@ -9,15 +9,18 @@ The Model Creator tool is a UI tool on top of GNU Octave, exploiting the latter'
 For installing  individual packages, generic instructions can be found here: https://www.gnu.org/software/octave/doc/interpreter/Installing-and-Removing-Packages.html
 
 In a nutshell, from within the Octave environment, installation of the aforementioned packages can be performed as follows:
-pkg install -forge ga-0.9.8.tar.gz
-pkg install -forge nnet-0.1.13.tar.gz
+* pkg install -forge ga-0.9.8.tar.gz
+* pkg install -forge nnet-0.1.13.tar.gz
 
 Alternatively, the user can download manually the tar.gz files, set the working dir of Octave to the location of local storage of the files and use the following commands:
-pkg install ga-0.9.8.tar.gz
-pkg install nnet-0.1.13.tar.gz
+* pkg install ga-0.9.8.tar.gz
+* pkg install nnet-0.1.13.tar.gz
  
 ## Download of Model Creator tool
-The tool's script bundle can be downloaded as a zip file (ModelCreator.zip) from https://github.com/cloudperfect-project/CloudPerfect/tree/master/Mapping_Interference/ModelCreator. You can extract it in any location on the local disk however the Octave environment should be set to work with that dir
+The tool's script bundle can be downloaded as a zip file (ModelCreator.zip) from 
+* https://github.com/cloudperfect-project/CloudPerfect/tree/master/Mapping_Interference/ModelCreator
+
+You can extract it in any location on the local disk however the Octave environment should be set to work with that dir.
 
 ### Set Working Dir in Octave
 
