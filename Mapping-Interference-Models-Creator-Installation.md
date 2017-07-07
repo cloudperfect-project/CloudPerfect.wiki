@@ -24,5 +24,6 @@ The tool's script bundle can be downloaded as a zip file (ModelCreator.zip) from
 You can extract it in any location on the local disk however the Octave environment should be set to work with that dir.
 
 ### Set Working Dir in Octave
+In order to set the working directory in Octave to target the downloaded bundle, you need to navigate to the target location through the respective browser box in the Octave UI
 
 
