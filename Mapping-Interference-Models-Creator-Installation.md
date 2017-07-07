@@ -2,11 +2,25 @@
 
 ## Install dependencies
 The Model Creator tool is a UI tool on top of GNU Octave, exploiting the latter's nnet (for neural networks) and ga (Genetic Algorithms) packages. Thus the dependencies for the tool include:
-* GNU Octave version 4.0.3
+* GNU Octave version 4.0.3 (installation instructions at: https://www.gnu.org/software/octave/download.html)
 * ga-0.9.8 forge package
 * nnet-0.1.13 forge package
 
-Navigate in Octave environment (set working dir)
+For installing  individual packages, generic instructions can be found here: https://www.gnu.org/software/octave/doc/interpreter/Installing-and-Removing-Packages.html
+
+In a nutshell, from within the Octave environment, installation of the aforementioned packages can be performed as follows:
+pkg install -forge ga-0.9.8.tar.gz
+pkg install -forge nnet-0.1.13.tar.gz
+
+Alternatively, the user can download manually the tar.gz files, set the working dir of Octave to the location of local storage of the files and use the following commands:
+pkg install ga-0.9.8.tar.gz
+pkg install nnet-0.1.13.tar.gz
+ 
+## Download of Model Creator tool
+The tool's script bundle can be downloaded as a zip file from 
 
 extract files in working dir
 	Desciribe directory structure and where everything is stored
+
+
+Navigate in Octave environment (set working dir)
