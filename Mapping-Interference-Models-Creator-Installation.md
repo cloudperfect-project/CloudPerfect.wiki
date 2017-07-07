@@ -6,7 +6,8 @@ The Model Creator tool is a UI tool on top of GNU Octave, exploiting the latter'
 * ga-0.9.8 forge package
 * nnet-0.1.13 forge package
 
-For installing  individual packages, generic instructions can be found here: https://www.gnu.org/software/octave/doc/interpreter/Installing-and-Removing-Packages.html
+For installing  individual packages, generic instructions can be found here: 
+* https://www.gnu.org/software/octave/doc/interpreter/Installing-and-Removing-Packages.html
 
 In a nutshell, from within the Octave environment, installation of the aforementioned packages can be performed as follows:
 * pkg install -forge ga-0.9.8.tar.gz
