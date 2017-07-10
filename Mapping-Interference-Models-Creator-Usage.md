@@ -16,13 +16,21 @@ In the first screen, the user needs to select the mode of usage, which includes 
 The Single model options appear in the following figure:
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/singlemodel.png)
 
-++++++EXCEUTION SCREENSHOT
+ModelID is the indicator and is assigned by the user arbitrarily. However if an existing modelID is assigned, then the results of this run will overwrite all pre-existing results.
 
+InputFile option is the absolute path to the training dataset file.
+
+WorkDir is the location of the top level directory in which model storage will be performed. Inside this dir, separate folders per modelID will be created in order to store the execution results.
+
+NumInputs is the number of columns of the training set that refer to the model inputs. The remaining columns will be considered as outputs of the model.
+
+During execution, the scripts optimize the design of the network, a process that is printed in the output.
 
 ### Cascading models inputs
-
+The options of the cascading models mode appears in the following figure:
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/cascadingmodel.png)
 
+The only difference with relation to the single model creation is the documentation of the ModelIDIn and ModelIDOut parameters, which are stored and used during the get prediction functionality.
 
 ### Get prediction
 
