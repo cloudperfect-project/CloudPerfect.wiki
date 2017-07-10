@@ -1,1 +1,26 @@
-Online guide for the Model Creator UI Tool
+Online guide for the usage of the Model Creator UI Tool
+
+# Structure of the Tool and relation to provided scripts
+The Model Creator is a UI tool (modelcreator.m) in order to guide the creation of prediction models (nnscript.m) based on Artificial Neural Networks. The network design is optimized through the use of a Genetic Algorithm (createmodel.m). The entry point for the user is the modelcreator.m, which needs to be launched through the Octave environment
+
+# Usage of the tool
+## Mode Selection
+In the first screen, the user needs to select the mode of usage, which includes the
+* creation of a single, independent model, by providing the training set, consisting of multiple lines of performed indicative executions and the respective outputs
+* creation of a cascading model. The cascading model is a combination of baseline models that may feed their output as input to another model. The process of creating the cascading model is exactly the same as the single one, with the difference that information about which model ID it should feed as input or output is provided.
+* acquisition of prediction, based on a row file that indicates the inputs to the model   
+
+
+## Mode Execution
+
+
+
+
+## Results evaluation and storage
+Results are stored in a local folder (same as the location of the modelcreator.m script), in a subdirectory /modelID. Inside the directory, all model variations are stored in the subdirectory /variations (if the user opts for the storage in the final menu dialog), while the best model is stored and annotated as netModelID.mat file. This is the model based on which the predictions will be made. At the end of the execution, statistics for the created models are portrayed in order for the user to decide whether they want to keep the created model or delete all outcomes (if the model accuracy is not sufficient).
+
+
+
+
+
+
