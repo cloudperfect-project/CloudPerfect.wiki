@@ -33,8 +33,11 @@ The options of the cascading models mode appears in the following figure:
 The only difference with relation to the single model creation is the documentation of the ModelIDIn and ModelIDOut parameters, which are stored and used during the get prediction functionality.
 
 ### Get prediction
+The UI also offers the ability to get predictions based on a given modelID (even though the primary acquisition of predictions is anticipated to be through the respective REST interface of the Estimation Server). 
 
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/getprediction.png)
+
+The difference in the options case is the fact that now the inputs are an array of input values for the model inputs, for which the respective predicted outputs will be created.
 
 ## Results evaluation and storage
 Results are stored in a local folder (same as the location of the modelcreator.m script), in a subdirectory /modelID. Inside the directory, all model variations are stored in the subdirectory /variations (if the user opts for the storage in the final menu dialog), while the best model is stored and annotated as netModelID.mat file. This is the model based on which the predictions will be made. At the end of the execution, statistics for the created models are portrayed. 
