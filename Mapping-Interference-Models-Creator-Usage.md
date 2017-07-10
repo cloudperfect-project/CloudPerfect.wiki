@@ -12,12 +12,27 @@ In the first screen, the user needs to select the mode of usage, which includes 
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/menu1.png)
 
 ## Mode Execution
+### Single model options
+The Single model options appear in the following figure:
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/singlemodel.png)
+
+++++++EXCEUTION SCREENSHOT
 
 
+### Cascading models inputs
 
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/cascadingmodel.png)
+
+
+### Get prediction
+
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/getprediction.png)
 
 ## Results evaluation and storage
-Results are stored in a local folder (same as the location of the modelcreator.m script), in a subdirectory /modelID. Inside the directory, all model variations are stored in the subdirectory /variations (if the user opts for the storage in the final menu dialog), while the best model is stored and annotated as netModelID.mat file. This is the model based on which the predictions will be made. At the end of the execution, statistics for the created models are portrayed in order for the user to decide whether they want to keep the created model or delete all outcomes (if the model accuracy is not sufficient).
+Results are stored in a local folder (same as the location of the modelcreator.m script), in a subdirectory /modelID. Inside the directory, all model variations are stored in the subdirectory /variations (if the user opts for the storage in the final menu dialog), while the best model is stored and annotated as netModelID.mat file. This is the model based on which the predictions will be made. At the end of the execution, statistics for the created models are portrayed. 
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/OutputStats_Model_creation.png)
+
+In the end, the user can decide whether they want to keep the created model or delete all outcomes (if the model accuracy is not sufficient). In this case the process needs to be repeated from the beginning.
 
 
 
