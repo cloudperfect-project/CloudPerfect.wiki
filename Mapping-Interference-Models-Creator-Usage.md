@@ -9,7 +9,7 @@ In the first screen, the user needs to select the mode of usage, which includes 
 * creation of a single, independent model, by providing the training set, consisting of multiple lines of performed indicative executions and the respective outputs
 * creation of a cascading model. The cascading model is a combination of baseline models that may feed their output as input to another model. The process of creating the cascading model is exactly the same as the single one, with the difference that information about which model ID it should feed as input or output is provided.
 * acquisition of prediction, based on a row file that indicates the inputs to the model   
-
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/menu1.png)
 
 ## Mode Execution
 
