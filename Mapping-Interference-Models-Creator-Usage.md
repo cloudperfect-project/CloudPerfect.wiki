@@ -8,6 +8,7 @@ The Model Creator is a UI tool (modelcreator.m) in order to guide the creation o
 In the first screen, the user needs to select the mode of usage, which includes the
 * creation of a single, independent model, by providing the training set, consisting of multiple lines of performed indicative executions and the respective outputs
 * creation of a cascading model. The cascading model is a combination of baseline models that may feed their output as input to another model. The process of creating the cascading model is exactly the same as the single one, with the difference that information about which model ID it should feed as input or output is provided.
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/cascade_image.png)
 * acquisition of prediction, based on a row file that indicates the inputs to the model   
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/menu1.png)
 
@@ -18,11 +19,12 @@ The Single model options appear in the following figure:
 
 ModelID is the indicator and is assigned by the user arbitrarily. However if an existing modelID is assigned, then the results of this run will overwrite all pre-existing results.
 
-InputFile option is the absolute path to the training dataset file.
+InputFile option is the absolute path to the training dataset file. The input file format should be a csv text file, including the training inputs and outputs as columns. As an example, in the following figure the provided csv has 3 columns (which are the inputs will be defined in the next NumInputs parameter):
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/csvformat.png)
 
 WorkDir is the location of the top level directory in which model storage will be performed. Inside this dir, separate folders per modelID will be created in order to store the execution results.
 
-NumInputs is the number of columns of the training set that refer to the model inputs. The remaining columns will be considered as outputs of the model.
+NumInputs is the number of columns of the training set that refer to the model inputs. The remaining columns will be considered as outputs of the model. For the previous example, the number of inputs is two, therefore the third column will be automatically considered as the predicted output.
 
 During execution, the scripts optimize the design of the network, a process that is printed in the output.
 
