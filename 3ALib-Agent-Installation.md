@@ -10,6 +10,16 @@ The jar file needs to be copied locally and be available for the next phase, whi
 
 # Docker Image Creation
 
+For the Docker Image Creation phase, one needs to start from the baseline Java image to speed up the process. Then the local 3alib jar file needs to be in a subdirectory (named 3alib) of the directory where the Dockerfile needed for the image creation resides. The content of the needed Dockerfile is:
+
+FROM library/open-jdk:latest
+COPY ./3alib /
+CMD ["ls"}
+
+For building the respective image, the following command needs to be used:
+docker build -t 3alib -f Dockerfile
+
+
 
 
 
