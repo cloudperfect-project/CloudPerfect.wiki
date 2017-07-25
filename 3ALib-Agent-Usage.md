@@ -24,7 +24,7 @@ With a body of
 In order to start a 3alib auditor, the necessary identifier for finding the secret file name is necessary. The command line Docker start would be in the following form:
 `POST http://server_IP:9000/api/docker/services/create
 
-{"Name":" DBUser-ProviderName-ServiceName","TaskTemplate":{"ContainerSpec":{"Mounts":[],"Image":"3alib_auditor:latest","Args":["java","-jar","3alibRunAuditor_vX_X.jar","--secret"," QoEUserID_providerName_serviceName_containerType "],"Env":[],"Labels":{}}},"Mode":{"Replicated":{"Replicas":1}},"EndpointSpec":{"Ports":[]},"Labels":{},"Networks":[{"Target":" static_overlay_network_name"}],"UpdateConfig":{"Parallelism":1,"Delay":0,"FailureAction":"continue"}}
+{"Name":" DBUser-ProviderName-ServiceName","TaskTemplate":{"ContainerSpec":{"Mounts":[],"Image":"3alib_auditor:latest","Args":["java","-jar","3alibRunAuditor_vX_X.jar -QoEUserID_providerName_serviceName_containerType","--secret"," QoEUserID_providerName_serviceName_containerType "],"Env":[],"Labels":{}}},"Mode":{"Replicated":{"Replicas":1}},"EndpointSpec":{"Ports":[]},"Labels":{},"Networks":[{"Target":" static_overlay_network_name"}],"UpdateConfig":{"Parallelism":1,"Delay":0,"FailureAction":"continue"}}
 `
 
 
