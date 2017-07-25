@@ -3,8 +3,11 @@ Usage instructions
 # Configuration options
 The created 3ALib Docker image is expected to be used in the Docker Swarm mode and launched via REST calls at the Docker Swarm manager. Following its creation and availability in the local Docker setup, any spawned instances need to be configured through a properties file. The contents include: location and credentials for the link with the backend DB for storing the samples, target cloud service (provider and service name) along with user credentials on that service, region (if applicable) for the cloud provider. 
 
+The needed information is passed via a properties file that is encrypted using the Docker Secrets mechanism. 
+![]( CloudPerfect/3ALib/DocImage/logfile.png )
 
-The needed information is passed via a properties file that is encrypted using the Docker Secrets mechanism. With the 1.13 version of Docker, a new feature has been introduced, the Secrets mechanism, for passing encrypted information to a container during startup and operation. As mentioned previously, given that a user may have various cloud services, the proper identifier for the backend should be a combination of the front-end user ID, enriched with the provider name and service name. An equivalent convention may be applied for the diversification of the secrets files that are needed for each container launch, as retrieved by the front-end input forms.
+
+With the 1.13 version of Docker, a new feature has been introduced, the Secrets mechanism, for passing encrypted information to a container during startup and operation. As mentioned previously, given that a user may have various cloud services, the proper identifier for the backend should be a combination of the front-end user ID, enriched with the provider name and service name. An equivalent convention may be applied for the diversification of the secrets files that are needed for each container launch, as retrieved by the front-end input forms.
 Upon receipt of the user credentials of the front-end form, the FE needs to issue the respective Docker command (trough the REST API) in order to create the respective secrets file, using as an identifier the naming convention mentioned above:
 `POST http://server_IP:9000/api/docker/secrets/create
 With a body of 
@@ -14,7 +17,7 @@ With a body of
 		{
                   "label1": "value"
              },
-"Data": "VEhJUyBJUyBOT1QgQSBSRUFMIENFUlRJRklDQVRFCg==" //base64 encoded data 
+"Data": "VEhJUyBJUyBOT1sdssfsfFMIENFUlRJRklDQVRFCg==" //base64 encoded data 
 }
   `
 
@@ -30,7 +33,9 @@ In order to start a 3alib auditor, the necessary identifier for finding the secr
 
 
 ## Parameter passing- API mapping to Docker REST API
-
+![]( CloudPerfect/3ALib/DocImage/mapping.png )
 
 
 # Monitoring of operation
+Monitoring of the agent operation can be performed via a range of typical Docker plugins and UIs. From our experience the optimal was portainer.io plugin, through which the service's state can be monitored, as well as the printouts inside the container execution.
+An indirect monitoring could be achieved through examining the population of the backend storage DB in case samples are actually inserted. However this aspect depends also on the actual deployment mode of the cloud service (no samples will be acquired if the deployment scheme of the cloud service does not conform to the service's SLA requirements). 
