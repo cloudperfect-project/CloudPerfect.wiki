@@ -10,24 +10,12 @@ docker secret create QoEUserID_providerName_serviceName_containerType
  
 # Launch of Agent
 In order to start a 3alib auditor, the front-end should acquire the necessary user input from a respective web form and parse it to create the necessary service call. A command line Docker start would be in the following form:
-docker service create --replicas 1 --name (QoEUserID_providerName_serviceName_containerType) --restart-condition any --secret=" QoEUserID_providerName_serviceName_containerType " --network=static_overlay_network_name 3alib_auditor
+`docker service create --replicas 1 --name (QoEUserID_providerName_serviceName_containerType) --restart-condition any --secret=" QoEUserID_providerName_serviceName_containerType " --network=static_overlay_network_name 3alib_auditor`
 or via the Docker REST API option. 
 
 
 ## Parameter passing- API mapping to Docker REST API
-Parameter	Static/Dynamic	Sensitive	Way of passing
-DBuser	Dynamic, inherited from QoE user ID (Front-End)	No	Argument of docker create service command, also included in secret file (for one universal way of configuration of the agent)
-DBkey	Dynamic, inherited from QoE Front-End	Yes	Included in secret file
-databaseIP	Static	No	 included in secret file (for one universal way of configuration of the agent)
-APIKey	Dynamic, retrieved from QoE Front-End	Yes	Included in secret file
-UserName(@Provider account)	Dynamic, retrieved from QoE Front-End user form	Yes	Included in secret file
-ProviderName	Dynamic, retrieved from QoE Front-End user form	No	included in secret file (for one universal way of configuration of the agent)
-ServiceName	Dynamic, retrieved from QoE Front-End user form	No	included in secret file (for one universal way of configuration of the agent)
-Region	Dynamic, retrieved from QoE Front-End user form	No	included in secret file (for one universal way of configuration of the agent)
-Overlay Network name (new)	Static	No	Argument of docker create service command
-Docker Service Name (new)	Dynamic (combination of DBUser-ProviderName-ServiceName)	No	Argument of docker create service command
-Container or action type (new)	Dynamic (SLA Auditor or Calculator)	No	Argument of docker create service command
-Duration (new)	For Calculator type	No	Previously runtime argument, now argument of launch command
+
 
 
 # Monitoring of operation
