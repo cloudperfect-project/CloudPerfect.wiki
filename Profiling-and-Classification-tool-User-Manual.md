@@ -7,7 +7,7 @@ a. Make sure that the benchmarks VM is up and running. This VM must have all ben
 b. Find the PID of the benchmarks VM (Open a terminal on the physical machine and type: ps aux|grep "name of the vm" )
 c. Find the IP of the benchmarks VM
 d. (needed only for console mode execution) Edit the installation-path/profiler/benchmark-info.txt configuration file so that it looks as follows:
-_aa_
+
 	_installation-path_
 	_VM_PID_
 	_Host_IP,Host_interface_
