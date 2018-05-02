@@ -14,10 +14,10 @@ The outcome of the aforementioned process (categorization) can be used from the 
 
 For running the Profiling and Classification tool a physical machine (1) with Linux will be needed. The tool can be run using only console or through graphical interface, depending on Linux distribution and user preference.The physical machine has the following Software Requirements:
 
-	-Linux OS (Ubuntu/Mint/Debian distribution)
-	-Java installed
-	-SSH installed
-	-Check in the /etc/sudoers file that the line: "Default requiretty" does not exist, or comment it if exists
+* Linux OS (Ubuntu/Mint/Debian distribution)
+* Java installed
+* SSH installed
+* Check in the /etc/sudoers file that the line: "Default requiretty" does not exist, or comment it if exists
 	
 The end-user of the tool can be a Cloud Adopter, that needs to profile/categorize a local app, or an IaaS Provider that needs to categorize her infrastructure VMs. Based on the mode of the tool used (Adopter/Provider mode), different Infrastructure Requirements are defined:
 ## Adopter Mode requirements 
@@ -27,16 +27,16 @@ Apart from the local physical machine (1), the tool needs:
  ### Configuring the Application VM (2)
 	No configurations apart from the ones indicated by the hosted application component/s.
  ### Configuring the Benchmark VM (3)
-	-CentOS 64-bit V6.5 Server
-	-SSH installed
-	-Main Benchmarks installed
-	-Check in the /etc/sudoers file that the line: "Default requiretty" does not exist, or comment it if exists
+* CentOS 64-bit V6.5 Server
+* SSH installed
+* Main Benchmarks installed
+* Check in the /etc/sudoers file that the line: "Default requiretty" does not exist, or comment it if exists
 ## Provider Mode requirements
 The physical machine (Controller node) needs to have access (same subnetwork) to an existing Openstack Cloud Node. In specific it requires:
--An Openstack release supporting Ceilometer (check here: https://releases.openstack.org/teams/telemetry.html) with at least one Compute Node
--Ceilometer plugin installed 
--Benchmarking Suite tool pre-installed in the Controller node (https://github.com/benchmarking-suite)
--MariaDB or MySQL installed
+* An Openstack release supporting Ceilometer (check here: https://releases.openstack.org/teams/telemetry.html) with at least one Compute Node
+* Ceilometer plugin installed 
+* Benchmarking Suite tool pre-installed in the Controller node (https://github.com/benchmarking-suite)
+* MariaDB or MySQL installed
 
 
 # Installation steps
