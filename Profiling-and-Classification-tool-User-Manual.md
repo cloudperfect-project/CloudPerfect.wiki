@@ -149,20 +149,20 @@ Note: Execution can be monitored via the terminal. When the whole process has fi
 ### Preparation
 On the physical host:
 
-a. Make sure that the Benchmarking Suite tool is properly installed, with its REST service up and running. 
+a. Make sure that the Benchmarking Suite tool is properly installed, with its REST service up and running. <br> 
 b. Create the PROFILES and CATEGORIES tables in MariaDB, by running the following SQL commands:
 * CREATE TABLE CATEGORIES (id MEDIUMINT NOT NULL AUTO_INCREMENT,  vm_id CHAR(50),  category CHAR(30),  PRIMARY KEY(id));
 * CREATE TABLE PROFILES (vm_id CHAR(50) NOT NULL PRIMARY KEY, usr FLOAT, system FLOAT, cpu DOUBLE, cpu_util FLOAT, cache_hits INT, cache_misses INT, VSZ FLOAT, RSS INT, MEM FLOAT, kB_rds FLOAT, kB_wrs FLOAT, d_rds FLOAT, d_wrs FLOAT, cpu_cycles FLOAT, Src_packs INT, Src_avBytess FLOAT, Src_avPacketSize FLOAT, Src_avPacketss FLOAT, Dest_packs INT, Dest_avBytess FLOAT, Dest_avPacketSize FLOAT, Dest_avPacketss FLOAT);
  
-c. Find the Provider ID of the current Openstack service, as defined in the Benchmarking Suite tool configuration file
-d. Get a valid authentication token for Ceilometer API
+c. Find the Provider ID of the current Openstack service, as defined in the Benchmarking Suite tool configuration file <br>
+d. Get a valid authentication token for Ceilometer API <br>
 e. Edit the installation-path/profiler/benchmark-provider-info.txt configuration file so that it looks as follows:
  <br>
 _installation-path_ <br>
 _Benchmark_Suite_URL_ <br>
 _Benchmark_Suite_Provider_ID,NeededVM_Type_Size,Workloads_file_ <br>
 _Ceilometer_Host_IP,Ceilometer_Auth_token_
-<br>
+<br> <br>
 where: <br>
 installation-path: The path that the tool is installed (set by default) <br>
 Benchmark_Suite_URL:  The REST API of the installed Benchmarking Suite tool <br>
@@ -171,7 +171,7 @@ NeededVM_Type_Size: The type and size of the VMs that will execute the benchmark
 Workloads_file: Full path of the workloads file (set by default) <br>
 Ceilometer_Host_IP: The IP of the host where Ceilometer is installed (usually it is the same node, so you can set “localhost”) <br>
 Ceilometer_Auth_token: A valid authentication token for accessing Ceilometer REST API  <br>
-
+ <br>
 ### Execution
 	To execute the profiling/classification for all benchmarks, the execution script has to be called with the following parameters: 
 	
