@@ -25,11 +25,10 @@ Where: <br>
  	VM_Root_pass: Benchmark VM root password  <br>
 	
 ###  Execution
-	
 On the physical host open a terminal and navigate to the installation-path. Type: 
 	
 sh profiler-run.sh
-
+	
 (a) To execute on console mode:
 
 * When the message “Choose your profiling target. Type [a] for application or [b] for benchmarks>” appears, type “b”.
@@ -99,11 +98,10 @@ Where: <br>
 	
 	
 ### Execution
-	
 On the physical host open a terminal and navigate to the installation-path. Type: 
 	
 sh profiler-run.sh
-
+	
 (a) To execute on console mode:
 
 * When the message “Choose your profiling target. Type [a] for application or [b] for benchmarks>” appears, type “a”.
@@ -137,8 +135,9 @@ TShark Info Group: <br>
 * Two buttons (Start/Stop) will appear on the screen.	Press the Start button, wait until enough time  has passed (for the application to execute the defined workload) and then press the Stop button to save the profiles.
 	
 * Finally, in the Linux terminal, run the classifier script:
-
+	
 sh ../classifier/classifier-run.sh
+	
 	
 * The following GUI will appear. Please provide the training file (BenchmarkProfiles-trainingFile.txt) along with the profiling result files (Pidstat.txt and Tshark.txt) to calculate the application Category
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/Classification-Tool-GUI.png)
@@ -231,10 +230,10 @@ Ceilometer_Host_IP: The IP of the host where Ceilometer is installed (usually it
 Ceilometer_Auth_token: A valid authentication token for accessing Ceilometer REST API <br>
 	
 ### Execution
-	
 To execute the profiling/classification for all benchmarks, the execution script has to be called with the following parameters: 
 	
-sh profiler-run.sh passw application file -p
+sh profiler-run.sh passw application file -p	
+
 * passw should be replaced with the password of the respective Linux user 
 * file should be replaced with the full path and name of the application-provider-info.txt configuration file  
 
