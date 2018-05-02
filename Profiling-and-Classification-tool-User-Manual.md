@@ -3,10 +3,10 @@
 ### Preparation
 On the physical host:
 
-	a. Make sure that the benchmarks VM is up and running. This VM must have all benchmarks and workloads already installed.
-	b. Find the PID of the benchmarks VM (Open a terminal on the physical machine and type: ps aux|grep "name of the vm" )
-	c. Find the IP of the benchmarks VM
-	d. (needed only for console mode execution) Edit the installation-path/profiler/benchmark-info.txt configuration file so that it looks as follows:
+a. Make sure that the benchmarks VM is up and running. This VM must have all benchmarks and workloads already installed.
+b. Find the PID of the benchmarks VM (Open a terminal on the physical machine and type: ps aux|grep "name of the vm" )
+c. Find the IP of the benchmarks VM
+d. (needed only for console mode execution) Edit the installation-path/profiler/benchmark-info.txt configuration file so that it looks as follows:
 
 installation-path
 VM_PID
@@ -30,14 +30,14 @@ On the physical host open a terminal and navigate to the installation-path. Type
 	
 sh profiler-run.sh
 
-	(a) To execute on console mode:
+(a) To execute on console mode:
 
 * When the message “Choose your profiling target. Type [a] for application or [b] for benchmarks>” appears, type “b”.
 * When the message “Please type [f] if you want to use the respective configuration txt file, else press enter (GUI will appear)> ” appears type “f” (this will take input values from the file defined in step (d) of preparation).
 * Provide the physical machine root password when asked.
 * Depending on the benchmarks and the workloads provided the execution may take more than an hour. 
 	
-	(b) To execute with graphical user interface mode:
+(b) To execute with graphical user interface mode:
  
 * When the message “Choose your profiling target. Type [a] for application or [b] for benchmarks>” appears type “b”.
 * When the message “Please type [f] if you want to use the respective configuration txt file, else press enter (GUI will appear)> ” appears press ENTER. A graphical interface appears which introduces a form with empty text fields.
@@ -45,23 +45,23 @@ sh profiler-run.sh
 
 * Specification of the fields (see step (d) of preparation):
 		
-		-Workspace path: The installation path 
+-Workspace path: The installation path 
 	
-		Pidstat Info Group:
-		-Process ID: Process ID of the application VM.
-		-password: Password for executing commands under root privileges.
+Pidstat Info Group:
+-Process ID: Process ID of the application VM.
+-password: Password for executing commands under root privileges.
 
-		TShark Info Group:
-		-IP to monitor: IP of the VM to be monitored.
-		-Ethernet card to monitor: The ethernet card on which tshark will capture traffic (the eth card of the physical host)
-		-password: Password for executing commands under root privileges.
+TShark Info Group:
+-IP to monitor: IP of the VM to be monitored.
+-Ethernet card to monitor: The ethernet card on which tshark will capture traffic (the eth card of the physical host)
+-password: Password for executing commands under root privileges.
 
-		Benchmark Info Group:
-		-VM IP: The IP of the Benchmark VM (used for the ssh command)
-		-VM user: The user for the SSH command
-		-Input File: The input file containing the commands for the workload execution.
-		-password: Password for the user used for the SSH command
-		-root password: Password for running commands under root privileges (in the Benchmark VM)
+Benchmark Info Group:
+-VM IP: The IP of the Benchmark VM (used for the ssh command)
+-VM user: The user for the SSH command
+-Input File: The input file containing the commands for the workload execution.
+-password: Password for the user used for the SSH command
+-root password: Password for running commands under root privileges (in the Benchmark VM)
 		
 * Fill the fields of the form and press the OK button. Then wait until the whole process is finished. 
 	
@@ -81,21 +81,21 @@ Detailed information about profile metrics can be found in CloudPerfect delivera
 ### Preparation
 On the physical host:
 	
-	a. Make sure that the application VM is up and running.
-	b. Find the PID of the application VM (Open a terminal on the physical machine and type: ps aux|grep "name of the vm")
-	c. Find the IP of the application VM
-	d. (needed only for console mode execution) Edit the installation-path/profiler/application-info.txt configuration file so that it looks as follows:
+a. Make sure that the application VM is up and running.
+b. Find the PID of the application VM (Open a terminal on the physical machine and type: ps aux|grep "name of the vm")
+c. Find the IP of the application VM
+d. (needed only for console mode execution) Edit the installation-path/profiler/application-info.txt configuration file so that it looks as follows:
 
-installation-path
-VM_PID,Exec_Time
-Host_IP,Host_interface
+`installation-path`
+`VM_PID,Exec_Time`
+`Host_IP,Host_interface`
 
-	Where:
-	installation-path: The path that the tool is installed (set by default)
-	VM_PID:  PID of the benchmarks VM
-	Exec_Time: The time that the profiling of the application will run (in seconds)
-	Host_IP:  IP of the VM to be monitored
-	Host_interface: Physical machine Network Interface
+Where:
+installation-path: The path that the tool is installed (set by default)
+VM_PID:  PID of the benchmarks VM
+Exec_Time: The time that the profiling of the application will run (in seconds)
+Host_IP:  IP of the VM to be monitored
+Host_interface: Physical machine Network Interface
 	
 	
 ### Execution
@@ -104,7 +104,7 @@ On the physical host open a terminal and navigate to the installation-path. Type
 	
 sh profiler-run.sh
 
-	(a) To execute on console mode:
+(a) To execute on console mode:
 
 * When the message “Choose your profiling target. Type [a] for application or [b] for benchmarks>” appears, type “a”.
 * When the message “Please type [f] if you want to use the respective configuration txt file, else press enter (GUI will appear)> ” appears, type “f” (this will take input values from the file defined in step (d) of preparation).
@@ -113,7 +113,7 @@ sh profiler-run.sh
 The profiling will run based on the Exec_Time parameter provided in the configuration file and will then generate two profile result files in the profiler folder (Pidstat.txt and Tshark.txt).
 Those files will be automatically provided to the classifier, along with the “BenchmarkProfiles-trainingFile.txt” (profiling of benchmarks must have already ran), which will finally return the application Category in the console.
 
-	(b) To execute on graphical user interface mode:
+(b) To execute on graphical user interface mode:
 * When the message “Choose your profiling target. Type [a] for application or [b] for benchmarks>” appears, type “a”.
 * When the message “Please type [f] if you want to use the respective configuration txt file, else press enter (GUI will appear)> ” appears, type ENTER.
 * Then a graphical interface appears which introduces a form with empty text fields.
@@ -121,16 +121,16 @@ Those files will be automatically provided to the classifier, along with the “
 
 * Specification of the fields:
 		
-		-Workspace path: The workspace directory (see step (d) of preparation) 
+-Workspace path: The workspace directory (see step (d) of preparation) 
 	
-		Pidstat Info Group:
-		-Process ID: Process ID of the application VM.
-		-password: Password for executing commands under root privileges.
+Pidstat Info Group:
+-Process ID: Process ID of the application VM.
+-password: Password for executing commands under root privileges.
 
-		TShark Info Group:
-		-IP to monitor: IP of the VM to be monitored.
-		-Ethernet card to monitor: The ethernet card on which tshark will capture traffic (the eth card of the physical host)
-		-password: Password for executing commands under root privileges.
+TShark Info Group:
+-IP to monitor: IP of the VM to be monitored.
+-Ethernet card to monitor: The ethernet card on which tshark will capture traffic (the eth card of the physical host)
+-password: Password for executing commands under root privileges.
 
 * Fill the fields of the form and press the OK button.
 	
@@ -149,30 +149,28 @@ Note: Execution can be monitored via the terminal. When the whole process has fi
 ### Preparation
 On the physical host:
 
-	a. Make sure that the Benchmarking Suite tool is properly installed, with its REST service up and running. 
-	b. Create the PROFILES and CATEGORIES tables in MariaDB, by running the following SQL commands:
+a. Make sure that the Benchmarking Suite tool is properly installed, with its REST service up and running. 
+b. Create the PROFILES and CATEGORIES tables in MariaDB, by running the following SQL commands:
 * CREATE TABLE CATEGORIES (id MEDIUMINT NOT NULL AUTO_INCREMENT,  vm_id CHAR(50),  category CHAR(30),  PRIMARY KEY(id));
-
 * CREATE TABLE PROFILES (vm_id CHAR(50) NOT NULL PRIMARY KEY, usr FLOAT, system FLOAT, cpu DOUBLE, cpu_util FLOAT, cache_hits INT, cache_misses INT, VSZ FLOAT, RSS INT, MEM FLOAT, kB_rds FLOAT, kB_wrs FLOAT, d_rds FLOAT, d_wrs FLOAT, cpu_cycles FLOAT, Src_packs INT, Src_avBytess FLOAT, Src_avPacketSize FLOAT, Src_avPacketss FLOAT, Dest_packs INT, Dest_avBytess FLOAT, Dest_avPacketSize FLOAT, Dest_avPacketss FLOAT);
  
 c. Find the Provider ID of the current Openstack service, as defined in the Benchmarking Suite tool configuration file
-	d. Get a valid authentication token for Ceilometer API
-	e. Edit the installation-path/profiler/benchmark-provider-info.txt configuration file so that it looks as follows:
+d. Get a valid authentication token for Ceilometer API
+e. Edit the installation-path/profiler/benchmark-provider-info.txt configuration file so that it looks as follows:
 
-installation-path
-Benchmark_Suite_URL
-Benchmark_Suite_Provider_ID,NeededVM_Type_Size,Workloads_file
-Ceilometer_Host_IP,Ceilometer_Auth_token
+`installation-path`
+`Benchmark_Suite_URL`
+`Benchmark_Suite_Provider_ID,NeededVM_Type_Size,Workloads_file`
+`Ceilometer_Host_IP,Ceilometer_Auth_token`
 
-	Where:
-	installation-path: The path that the tool is installed (set by default)
-	Benchmark_Suite_URL:  The REST API of the installed Benchmarking Suite tool
-	Benchmark_Suite_Provider_ID: The Provider ID defined in the Bench Suite configuration file
-	NeededVM_Type_Size: The type and size of the VMs that will execute the benchmarks (usually you can set “centos_micro”)
-	Workloads_file: Full path of the workloads file (set by default)
-	Ceilometer_Host_IP: The IP of the host where Ceilometer is installed (usually it is the same node, so you can set “localhost”)
-	Ceilometer_Auth_token: A valid authentication token for accessing Ceilometer REST API 
-
+where:
+installation-path: The path that the tool is installed (set by default)
+Benchmark_Suite_URL:  The REST API of the installed Benchmarking Suite tool
+Benchmark_Suite_Provider_ID: The Provider ID defined in the Bench Suite configuration file
+NeededVM_Type_Size: The type and size of the VMs that will execute the benchmarks (usually you can set “centos_micro”)
+Workloads_file: Full path of the workloads file (set by default)
+Ceilometer_Host_IP: The IP of the host where Ceilometer is installed (usually it is the same node, so you can set “localhost”)
+Ceilometer_Auth_token: A valid authentication token for accessing Ceilometer REST API 
 
 ### Execution
 	To execute the profiling/classification for all benchmarks, the execution script has to be called with the following parameters: 
@@ -217,20 +215,20 @@ https://docs.openstack.org/ceilometer/latest/admin/telemetry-measurements.html
 ### Preparation
 On the physical host:
 	
-	a. Retrieve the Virtual Machine ID that will be profiled/classified from the administrative environment of Openstack
-	b. Get a valid authentication token for Ceilometer API
-	c. Edit the installation-path/profiler/application-provider-info.txt configuration file so that it looks as follows:
+a. Retrieve the Virtual Machine ID that will be profiled/classified from the administrative environment of Openstack
+b. Get a valid authentication token for Ceilometer API
+c. Edit the installation-path/profiler/application-provider-info.txt configuration file so that it looks as follows:
 
-installation-path
-VM_ID,Exec_Time
-Ceilometer_Host_IP,Ceilometer_Auth_token
+`installation-path`
+`VM_ID,Exec_Time`
+`Ceilometer_Host_IP,Ceilometer_Auth_token`
 
-	Where:
-	installation-path: The path that the tool is installed (set by default)
-	VM_ID:  The ID of the VM
-	Exec_Time: The time that the profiling of the application will run in seconds (usually set to 300)
-	Ceilometer_Host_IP: The IP of the host where Ceilometer is installed (usually it is the same node, so you can set “localhost”)
-	Ceilometer_Auth_token: A valid authentication token for accessing Ceilometer REST API
+Where:
+installation-path: The path that the tool is installed (set by default)
+VM_ID:  The ID of the VM
+Exec_Time: The time that the profiling of the application will run in seconds (usually set to 300)
+Ceilometer_Host_IP: The IP of the host where Ceilometer is installed (usually it is the same node, so you can set “localhost”)
+Ceilometer_Auth_token: A valid authentication token for accessing Ceilometer REST API
 	
 ### Execution
 	
@@ -251,16 +249,10 @@ Execution was successful only if every command terminated with exit value: 0.
 
 Possible error messages:
 
-	-Invalid workspace! Exiting... : Error meaning that the workspace path provided by the user does not exist. 
-
-	-Wrong password (Pidstat or Tshark)! Exiting... : Error meaning that the password the user provided for running the corresponding commands under root privileges was wrong. 
-
-	-Wrong Process ID! Exiting... : Error meaning that the PID the user provided does not correspond to a valid process of the OS.
-
-	-Wrong network device! Exiting... : Error meaning that the name of the ethernet card was not valid.
-
-	-Error in command. Exiting ... : Error meaning that one or more of the system commands executed were not terminated with 0 exit value (Unexpected error, the profiling process must be repeated)
-
-	-Please enter argument: application/benchmarks : Error meaning that the command for executing the jar file was incorrect. User must retype the command correctly.
-	
-	-Wrong number of arguments! : Error meaning that the number of arguments provided when running the execution script were wrong. User must retype the command correctly.
+-Invalid workspace! Exiting... : Error meaning that the workspace path provided by the user does not exist. 
+-Wrong password (Pidstat or Tshark)! Exiting... : Error meaning that the password the user provided for running the corresponding commands under root privileges was wrong. 
+-Wrong Process ID! Exiting... : Error meaning that the PID the user provided does not correspond to a valid process of the OS.
+-Wrong network device! Exiting... : Error meaning that the name of the ethernet card was not valid.
+-Error in command. Exiting ... : Error meaning that one or more of the system commands executed were not terminated with 0 exit value (Unexpected error, the profiling process must be repeated)
+-Please enter argument: application/benchmarks : Error meaning that the command for executing the jar file was incorrect. User must retype the command correctly.
+-Wrong number of arguments! : Error meaning that the number of arguments provided when running the execution script were wrong. User must retype the command correctly.
