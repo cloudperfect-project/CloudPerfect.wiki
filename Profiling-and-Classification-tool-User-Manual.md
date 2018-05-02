@@ -27,8 +27,9 @@ Where: <br>
 ###  Execution
 On the physical host open a terminal and navigate to the installation-path. Type: 
 > `	sh profiler-run.sh	`
-(a) To execute on console mode:
 
+
+(a) To execute on console mode:
 * When the message “Choose your profiling target. Type [a] for application or [b] for benchmarks>” appears, type “b”.
 * When the message “Please type [f] if you want to use the respective configuration txt file, else press enter (GUI will appear)> ” appears type “f” (this will take input values from the file defined in step (d) of preparation).
 * Provide the physical machine root password when asked.
@@ -98,8 +99,9 @@ Where: <br>
 ### Execution
 On the physical host open a terminal and navigate to the installation-path. Type: 
 > `	sh profiler-run.sh	`
-(a) To execute on console mode:
 
+
+(a) To execute on console mode:
 * When the message “Choose your profiling target. Type [a] for application or [b] for benchmarks>” appears, type “a”.
 * When the message “Please type [f] if you want to use the respective configuration txt file, else press enter (GUI will appear)> ” appears, type “f” (this will take input values from the file defined in step (d) of preparation).
 * Provide the physical machine root password when asked.
