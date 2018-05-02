@@ -8,21 +8,21 @@ b. Find the PID of the benchmarks VM (Open a terminal on the physical machine an
 c. Find the IP of the benchmarks VM
 d. (needed only for console mode execution) Edit the installation-path/profiler/benchmark-info.txt configuration file so that it looks as follows:
 
-_installation-path_
-_VM_PID_
-_Host_IP,Host_interface_
-_VM_IP,VM_User,Workloads_file,VM_User_pass,VM_Root_pass_
+_installation-path_ <br>
+_VM_PID_  <br>
+_Host_IP,Host_interface_ <br>
+_VM_IP,VM_User,Workloads_file,VM_User_pass,VM_Root_pass_ 
 
-Where:
-	installation-path: The path that the tool is installed (set by default)
- 	VM_PID:  PID of the benchmarks VM
- 	Host_IP: Physical machine IP
- 	Host_interface: Physical machine Network Interface
- 	VM_IP: IP of the benchmarks VM
- 	VM_User: Benchmark VM Username
- 	Workloads_file: Full path of the workloads file (set by default)
- 	VM_User_pass: Benchmark VM User password
- 	VM_Root_pass: Benchmark VM root password 
+Where: <br>
+	installation-path: The path that the tool is installed (set by default) <br>
+ 	VM_PID:  PID of the benchmarks VM <br>
+ 	Host_IP: Physical machine IP <br>
+ 	Host_interface: Physical machine Network Interface <br>
+ 	VM_IP: IP of the benchmarks VM <br>
+ 	VM_User: Benchmark VM Username <br>
+ 	Workloads_file: Full path of the workloads file (set by default) <br>
+ 	VM_User_pass: Benchmark VM User password <br>
+ 	VM_Root_pass: Benchmark VM root password  <br>
 	
 ###  Execution
 	
@@ -44,24 +44,24 @@ sh profiler-run.sh
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/Profiling-Benchmarks-GUI.png)
 
 * Specification of the fields (see step (d) of preparation):
-		
--Workspace path: The installation path 
-	
-Pidstat Info Group:
--Process ID: Process ID of the application VM.
+		 <br>
+-Workspace path: The installation path  <br>
+	 <br>
+Pidstat Info Group: <br>
+-Process ID: Process ID of the application VM. <br>
+-password: Password for executing commands under root privileges. <br>
+ <br> <br>
+TShark Info Group: <br>
+-IP to monitor: IP of the VM to be monitored. <br>
+-Ethernet card to monitor: The ethernet card on which tshark will capture traffic (the eth card of the physical host) <br>
 -password: Password for executing commands under root privileges.
-
-TShark Info Group:
--IP to monitor: IP of the VM to be monitored.
--Ethernet card to monitor: The ethernet card on which tshark will capture traffic (the eth card of the physical host)
--password: Password for executing commands under root privileges.
-
-Benchmark Info Group:
--VM IP: The IP of the Benchmark VM (used for the ssh command)
--VM user: The user for the SSH command
--Input File: The input file containing the commands for the workload execution.
--password: Password for the user used for the SSH command
--root password: Password for running commands under root privileges (in the Benchmark VM)
+ <br> <br>
+Benchmark Info Group: <br>
+-VM IP: The IP of the Benchmark VM (used for the ssh command) <br>
+-VM user: The user for the SSH command <br>
+-Input File: The input file containing the commands for the workload execution. <br>
+-password: Password for the user used for the SSH command <br>
+-root password: Password for running commands under root privileges (in the Benchmark VM) <br>
 		
 * Fill the fields of the form and press the OK button. Then wait until the whole process is finished. 
 	
@@ -74,9 +74,9 @@ The aforementioned results file will contain some labels (benchmark-workload nam
 The profile vector is consisted of 23 values which represent the following pidstat and tshark output metrics (in the same order as provided in the results):
 %user, %system, %guest, %CPU, CPU, kB_rd/s, kB_wr/s, kB_ccwr/s, minflt/s, majflt/s, VSZ Virtual Size, RSS, %MEM, cswch/s, nvcswch/s, number of packets, data byte rate (bytes/s), average packet size (bytes), average packet rate (packets/s).
 Last four values of network metrics are provided both for the monitored IP acting as source as well as acting as destination.
-
+ <br>
 Detailed information about profile metrics can be found in CloudPerfect deliverable D2.3, sect. 5.1.1: Monitored Metrics per VM.
-
+ 
 ## Profiling and Categorizing the Application VM
 ### Preparation
 On the physical host:
@@ -84,18 +84,18 @@ On the physical host:
 a. Make sure that the application VM is up and running.
 b. Find the PID of the application VM (Open a terminal on the physical machine and type: ps aux|grep "name of the vm")
 c. Find the IP of the application VM
-d. (needed only for console mode execution) Edit the installation-path/profiler/application-info.txt configuration file so that it looks as follows:
+d. (needed only for console mode execution) Edit the installation-path/profiler/application-info.txt configuration file so that it looks as follows: <br>
 
-	-installation-path`
-	-VM_PID,Exec_Time`
-	-Host_IP,Host_interface`
+_installation-path_ <br>
+_VM_PID,Exec_Time_ <br>
+_Host_IP,Host_interface_ <br>
 
-Where:
-	installation-path: The path that the tool is installed (set by default)
-	VM_PID:  PID of the benchmarks VM
-	Exec_Time: The time that the profiling of the application will run (in seconds)
-	Host_IP:  IP of the VM to be monitored
-	Host_interface: Physical machine Network Interface
+Where: <br>
+	installation-path: The path that the tool is installed (set by default) <br>
+	VM_PID:  PID of the benchmarks VM <br>
+	Exec_Time: The time that the profiling of the application will run (in seconds) <br>
+	Host_IP:  IP of the VM to be monitored <br>
+	Host_interface: Physical machine Network Interface 
 	
 	
 ### Execution
@@ -120,17 +120,17 @@ Those files will be automatically provided to the classifier, along with the “
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/Profiling-app-GUI.png)
 
 * Specification of the fields:
-		
--Workspace path: The workspace directory (see step (d) of preparation) 
-	
-Pidstat Info Group:
--Process ID: Process ID of the application VM.
--password: Password for executing commands under root privileges.
-
-TShark Info Group:
--IP to monitor: IP of the VM to be monitored.
--Ethernet card to monitor: The ethernet card on which tshark will capture traffic (the eth card of the physical host)
--password: Password for executing commands under root privileges.
+		 <br>
+-Workspace path: The workspace directory (see step (d) of preparation)  <br>
+	 <br> <br>
+Pidstat Info Group: <br>
+-Process ID: Process ID of the application VM. <br>
+-password: Password for executing commands under root privileges. <br>
+ <br> <br>
+TShark Info Group: <br>
+-IP to monitor: IP of the VM to be monitored. <br>
+-Ethernet card to monitor: The ethernet card on which tshark will capture traffic (the eth card of the physical host) <br>
+-password: Password for executing commands under root privileges. <br>
 
 * Fill the fields of the form and press the OK button.
 	
@@ -157,20 +157,20 @@ b. Create the PROFILES and CATEGORIES tables in MariaDB, by running the followin
 c. Find the Provider ID of the current Openstack service, as defined in the Benchmarking Suite tool configuration file
 d. Get a valid authentication token for Ceilometer API
 e. Edit the installation-path/profiler/benchmark-provider-info.txt configuration file so that it looks as follows:
-
-	-installation-path`
-	-Benchmark_Suite_URL`
-	-Benchmark_Suite_Provider_ID,NeededVM_Type_Size,Workloads_file`
-	-Ceilometer_Host_IP,Ceilometer_Auth_token`
-
-where:
-installation-path: The path that the tool is installed (set by default)
-Benchmark_Suite_URL:  The REST API of the installed Benchmarking Suite tool
-Benchmark_Suite_Provider_ID: The Provider ID defined in the Bench Suite configuration file
-NeededVM_Type_Size: The type and size of the VMs that will execute the benchmarks (usually you can set “centos_micro”)
-Workloads_file: Full path of the workloads file (set by default)
-Ceilometer_Host_IP: The IP of the host where Ceilometer is installed (usually it is the same node, so you can set “localhost”)
-Ceilometer_Auth_token: A valid authentication token for accessing Ceilometer REST API 
+ <br>
+_installation-path_ <br>
+_Benchmark_Suite_URL_ <br>
+_Benchmark_Suite_Provider_ID,NeededVM_Type_Size,Workloads_file_ <br>
+_Ceilometer_Host_IP,Ceilometer_Auth_token_
+<br>
+where: <br>
+installation-path: The path that the tool is installed (set by default) <br>
+Benchmark_Suite_URL:  The REST API of the installed Benchmarking Suite tool <br>
+Benchmark_Suite_Provider_ID: The Provider ID defined in the Bench Suite configuration file <br>
+NeededVM_Type_Size: The type and size of the VMs that will execute the benchmarks (usually you can set “centos_micro”) <br>
+Workloads_file: Full path of the workloads file (set by default) <br>
+Ceilometer_Host_IP: The IP of the host where Ceilometer is installed (usually it is the same node, so you can set “localhost”) <br>
+Ceilometer_Auth_token: A valid authentication token for accessing Ceilometer REST API  <br>
 
 ### Execution
 	To execute the profiling/classification for all benchmarks, the execution script has to be called with the following parameters: 
@@ -219,16 +219,16 @@ a. Retrieve the Virtual Machine ID that will be profiled/classified from the adm
 b. Get a valid authentication token for Ceilometer API
 c. Edit the installation-path/profiler/application-provider-info.txt configuration file so that it looks as follows:
 
-`installation-path`
-`VM_ID,Exec_Time`
-`Ceilometer_Host_IP,Ceilometer_Auth_token`
-
-Where:
-installation-path: The path that the tool is installed (set by default)
-VM_ID:  The ID of the VM
-Exec_Time: The time that the profiling of the application will run in seconds (usually set to 300)
-Ceilometer_Host_IP: The IP of the host where Ceilometer is installed (usually it is the same node, so you can set “localhost”)
-Ceilometer_Auth_token: A valid authentication token for accessing Ceilometer REST API
+_installation-path_ <br>
+_VM_ID,Exec_Time_ <br>
+_Ceilometer_Host_IP,Ceilometer_Auth_token_ <br>
+ <br>
+Where: <br>
+installation-path: The path that the tool is installed (set by default) <br>
+VM_ID:  The ID of the VM <br>
+Exec_Time: The time that the profiling of the application will run in seconds (usually set to 300) <br>
+Ceilometer_Host_IP: The IP of the host where Ceilometer is installed (usually it is the same node, so you can set “localhost”) <br>
+Ceilometer_Auth_token: A valid authentication token for accessing Ceilometer REST API <br>
 	
 ### Execution
 	
