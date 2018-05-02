@@ -172,9 +172,8 @@ Ceilometer_Host_IP: The IP of the host where Ceilometer is installed (usually it
 Ceilometer_Auth_token: A valid authentication token for accessing Ceilometer REST API  <br>
  <br>
 ### Execution
-	To execute the profiling/classification for all benchmarks, the execution script has to be called with the following parameters: 
-	
-sh profiler-run.sh passw benchmarks file -p
+To execute the profiling/classification for all benchmarks, the execution script has to be called with the following parameters:
+> `	sh profiler-run.sh passw benchmarks file -p	`
 * passw should be replaced with the password of the respective Linux user 
 * file should be replaced with the full path and name of the benchmark-provider-info.txt configuration file  
 * Depending on the benchmarks and the workloads provided the execution may take more than an hour. 
