@@ -8,12 +8,12 @@ b. Find the PID of the benchmarks VM (Open a terminal on the physical machine an
 c. Find the IP of the benchmarks VM
 d. (needed only for console mode execution) Edit the installation-path/profiler/benchmark-info.txt configuration file so that it looks as follows:
 
-installation-path
-VM_PID
-Host_IP,Host_interface
-VM_IP,VM_User,Workloads_file,VM_User_pass,VM_Root_pass
+	-installation-path
+	-VM_PID
+	-Host_IP,Host_interface
+	-VM_IP,VM_User,Workloads_file,VM_User_pass,VM_Root_pass
 
-	Where:
+Where:
 	installation-path: The path that the tool is installed (set by default)
 	VM_PID:  PID of the benchmarks VM
 	Host_IP: Physical machine IP
@@ -86,16 +86,16 @@ b. Find the PID of the application VM (Open a terminal on the physical machine a
 c. Find the IP of the application VM
 d. (needed only for console mode execution) Edit the installation-path/profiler/application-info.txt configuration file so that it looks as follows:
 
-`installation-path`
-`VM_PID,Exec_Time`
-`Host_IP,Host_interface`
+	-installation-path`
+	-VM_PID,Exec_Time`
+	-Host_IP,Host_interface`
 
 Where:
-installation-path: The path that the tool is installed (set by default)
-VM_PID:  PID of the benchmarks VM
-Exec_Time: The time that the profiling of the application will run (in seconds)
-Host_IP:  IP of the VM to be monitored
-Host_interface: Physical machine Network Interface
+	installation-path: The path that the tool is installed (set by default)
+	VM_PID:  PID of the benchmarks VM
+	Exec_Time: The time that the profiling of the application will run (in seconds)
+	Host_IP:  IP of the VM to be monitored
+	Host_interface: Physical machine Network Interface
 	
 	
 ### Execution
@@ -158,10 +158,10 @@ c. Find the Provider ID of the current Openstack service, as defined in the Benc
 d. Get a valid authentication token for Ceilometer API
 e. Edit the installation-path/profiler/benchmark-provider-info.txt configuration file so that it looks as follows:
 
-`installation-path`
-`Benchmark_Suite_URL`
-`Benchmark_Suite_Provider_ID,NeededVM_Type_Size,Workloads_file`
-`Ceilometer_Host_IP,Ceilometer_Auth_token`
+	-installation-path`
+	-Benchmark_Suite_URL`
+	-Benchmark_Suite_Provider_ID,NeededVM_Type_Size,Workloads_file`
+	-Ceilometer_Host_IP,Ceilometer_Auth_token`
 
 where:
 installation-path: The path that the tool is installed (set by default)
