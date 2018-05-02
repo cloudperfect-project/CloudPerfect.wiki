@@ -8,21 +8,21 @@ b. Find the PID of the benchmarks VM (Open a terminal on the physical machine an
 c. Find the IP of the benchmarks VM
 d. (needed only for console mode execution) Edit the installation-path/profiler/benchmark-info.txt configuration file so that it looks as follows:
 
-	_installation-path
+	_installation-path_
 	VM_PID
 	Host_IP,Host_interface
-	VM_IP,VM_User,Workloads_file,VM_User_pass,VM_Root_pass_
+	VM_IP,VM_User,Workloads_file,VM_User_pass,VM_Root_pass
 
 Where:
 	installation-path: The path that the tool is installed (set by default)
-	VM_PID:  PID of the benchmarks VM
-	Host_IP: Physical machine IP
-	Host_interface: Physical machine Network Interface
-	VM_IP: IP of the benchmarks VM
-	VM_User: Benchmark VM Username
-	Workloads_file: Full path of the workloads file (set by default)
-	VM_User_pass: Benchmark VM User password
-	VM_Root_pass: Benchmark VM root password 
+ 	VM_PID:  PID of the benchmarks VM
+ 	Host_IP: Physical machine IP
+ 	Host_interface: Physical machine Network Interface
+ 	VM_IP: IP of the benchmarks VM
+ 	VM_User: Benchmark VM Username
+ 	Workloads_file: Full path of the workloads file (set by default)
+ 	VM_User_pass: Benchmark VM User password
+ 	VM_Root_pass: Benchmark VM root password 
 	
 ###  Execution
 	
