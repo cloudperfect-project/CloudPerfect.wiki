@@ -1,4 +1,4 @@
-# Cloud Adopters
+# 1. Cloud Adopters
 ## Profiling of benchmarks (using the benchmarks VM)
 ### Preparation
 On the physical host:
@@ -144,7 +144,7 @@ sh ../classifier/classifier-run.sh
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/Classification-Tool-GUI.png)
 Note: Execution can be monitored via the terminal. When the whole process has finished make sure that every executed command has been terminated with exit value 0. For other errors see the errors section.
 	 
-# Cloud Providers
+# 2. Cloud Providers
 ## Profiling of benchmarks (using Benchmarking Suite tool)
 ### Preparation
 On the physical host:
@@ -242,17 +242,17 @@ The profiling will run based on the Exec_Time parameter provided in the configur
 
 The primary key of those records is the VM id. 
 
-# Monitor Execution and Cases of Misuse
+# 3. Monitor Execution and Cases of Misuse
 This section describes possible reasons for failure of the profiling process, together with some monitoring advice for solving them.
 Note: Every execution detail is printed on the terminal (System commands, actions). Monitor the exit values of the system commands.
 Execution was successful only if every command terminated with exit value: 0. 
 
 Possible error messages:
-
--Invalid workspace! Exiting... : Error meaning that the workspace path provided by the user does not exist. 
--Wrong password (Pidstat or Tshark)! Exiting... : Error meaning that the password the user provided for running the corresponding commands under root privileges was wrong. 
--Wrong Process ID! Exiting... : Error meaning that the PID the user provided does not correspond to a valid process of the OS.
--Wrong network device! Exiting... : Error meaning that the name of the ethernet card was not valid.
--Error in command. Exiting ... : Error meaning that one or more of the system commands executed were not terminated with 0 exit value (Unexpected error, the profiling process must be repeated)
--Please enter argument: application/benchmarks : Error meaning that the command for executing the jar file was incorrect. User must retype the command correctly.
--Wrong number of arguments! : Error meaning that the number of arguments provided when running the execution script were wrong. User must retype the command correctly.
+ <br>
+-Invalid workspace! Exiting... : Error meaning that the workspace path provided by the user does not exist.  <br>
+-Wrong password (Pidstat or Tshark)! Exiting... : Error meaning that the password the user provided for running the corresponding commands under root privileges was wrong.  <br>
+-Wrong Process ID! Exiting... : Error meaning that the PID the user provided does not correspond to a valid process of the OS. <br>
+-Wrong network device! Exiting... : Error meaning that the name of the ethernet card was not valid. <br>
+-Error in command. Exiting ... : Error meaning that one or more of the system commands executed were not terminated with 0 exit value (Unexpected error, the profiling process must be repeated) <br>
+-Please enter argument: application/benchmarks : Error meaning that the command for executing the jar file was incorrect. User must retype the command correctly. <br>
+-Wrong number of arguments! : Error meaning that the number of arguments provided when running the execution script were wrong. User must retype the command correctly. <br>
