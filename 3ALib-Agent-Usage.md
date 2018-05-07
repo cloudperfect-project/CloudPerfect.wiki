@@ -45,7 +45,7 @@ An indirect monitoring could be achieved through examining the population of the
 # SLA Calculation
 Containers of the calculator image will be launched locally and periodically in order to calculate and store the SLA-metric for each User-Provider-Service entity.
 To launch a calculator instance we use the command below:
-docker run --rm <name of image> java -jar <name of calculator>.jar <Provider Name-Service Name> <period e.g(monthly,daily,hourly)>
+docker run --rm <name of image> java -jar <name of calculator jar>.jar <Provider Name-Service Name> <period e.g(monthly,daily,hourly)>
 This command should be run in a periodically manner e.g(every month)
 In linux enviroment this could be done with the help of crontab.
 An Example of this configuration is given in this link.
