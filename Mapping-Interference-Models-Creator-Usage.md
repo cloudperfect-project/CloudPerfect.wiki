@@ -1,7 +1,7 @@
 Online guide for the usage of the Model Creator UI Tool
 
 # Structure of the Tool and relation to provided scripts
-The Model Creator is a UI tool (modelcreator.m) in order to guide the creation of prediction models (nnscript.m) based on Artificial Neural Networks. The network design is optimized through the use of a Genetic Algorithm (createmodel.m). The entry point for the user is the modelcreator.m, which needs to be launched through the Octave environment
+The Model Creator is a UI tool (modelcreator.m) in order to guide the creation of prediction models (nnscript.m) based on Artificial Neural Networks. The network design is optimized through the use of a Genetic Algorithm (createmodel.m). The entry point for the user is the modelcreator.m, which can be launched through the Octave environment or by just using the run batch file.
 
 # Usage of the tool
 ## Mode Selection
