@@ -249,3 +249,6 @@ Possible error messages:
 -Error in command. Exiting ... : Error meaning that one or more of the system commands executed were not terminated with 0 exit value (Unexpected error, the profiling process must be repeated) <br>
 -Please enter argument: application/benchmarks : Error meaning that the command for executing the jar file was incorrect. User must retype the command correctly. <br>
 -Wrong number of arguments! : Error meaning that the number of arguments provided when running the execution script were wrong. User must retype the command correctly. <br>
+
+# 4. Quick start guide
+To quickly run and experiment with this tool, firstly run the installation script (https://github.com/cloudperfect-project/CloudPerfect/wiki/Profiling-and-Classification-tool-Installation-guide) on your Linux and choose 'a' for adopter mode. After installed, you can run the profiler-run.sh script under /workspace/profiler to open profiler GUI and acquire profiles of simple VM processes running on your PC.
