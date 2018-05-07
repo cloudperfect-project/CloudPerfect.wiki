@@ -6,9 +6,9 @@ The Model Creator is a UI tool (modelcreator.m) in order to guide the creation o
 # Usage of the tool
 ## Mode Selection
 In the first screen, the user needs to select the mode of usage, which includes the
+
 * creation of a single, independent model, by providing the training set, consisting of multiple lines of performed indicative executions and the respective outputs
-* creation of a cascading model. The cascading model is a combination of baseline models that may feed their output as input to another model. The process of creating the cascading model is exactly the same as the single one, with the difference that information about which model ID it should feed as input or output is provided.
-![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/cascade_image.png)
+
 * acquisition of prediction, based on a row file that indicates the inputs to the model   
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/menu1.png)
 
@@ -28,11 +28,6 @@ NumInputs is the number of columns of the training set that refer to the model i
 
 During execution, the scripts optimize the design of the network, a process that is printed in the output.
 
-### Cascading models inputs
-The options of the cascading models mode appears in the following figure:
-![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/cascadingmodel.png)
-
-The only difference with relation to the single model creation is the documentation of the ModelIDIn and ModelIDOut parameters, which are stored and used during the get prediction functionality.
 
 ### Get prediction
 The UI also offers the ability to get predictions based on a given modelID (even though the primary acquisition of predictions is anticipated to be through the respective REST interface of the Estimation Server). 
