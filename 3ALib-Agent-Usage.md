@@ -41,3 +41,13 @@ In order to start a 3alib auditor, the necessary identifier for finding the secr
 # Monitoring of operation
 Monitoring of the agent operation can be performed via a range of typical Docker plugins and UIs. From our experience the optimal was portainer.io plugin, through which the service's state can be monitored, as well as the printouts inside the container execution.
 An indirect monitoring could be achieved through examining the population of the backend storage DB in case samples are actually inserted. However this aspect depends also on the actual deployment mode of the cloud service (no samples will be acquired if the deployment scheme of the cloud service does not conform to the service's SLA requirements). 
+
+# SLA Calculation
+Containers of the calculator image will be launched locally and periodically in order to calculate and store the SLA-metric for each User-Provider-Service entity.
+To launch a calculator instance we use the command below:
+docker run --rm <name of image> java -jar <name of calculator>.jar <Provider Name-Service Name> <period e.g(monthly,daily,hourly)>
+This command should be run in a periodically manner e.g(every month)
+In linux enviroment this could be done with the help of crontab.
+An Example of this configuration is given in this link.
+
+ 
