@@ -21,9 +21,9 @@ Alternatively, the user can download manually the tar.gz files, set the working 
 The tool's script bundle can be downloaded as a zip file (ModelCreator.zip) from 
 * https://github.com/cloudperfect-project/CloudPerfect/tree/master/Mapping_Interference/ModelCreator
 
-You can extract it in any location on the local disk however the Octave environment should be set to work with that dir.
+You can extract it in any location on the local disk.
 
-### Set Working Dir in Octave
+### Run scripts through Octave GUI
 In order to set the working directory in Octave to target the downloaded bundle, you need to navigate to the target location through the respective browser box in the Octave UI
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/setworkingdir.png?raw=true)
 
@@ -32,3 +32,7 @@ Following this, the Model Creator tool can be launched through the Octave UI wit
 
 and the result should be:
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/launch.png?raw=true)
+
+### Run scripts through a batch file
+In the extracted files just double-click the run batch file an the GUI of the tool will be popped-up.
+(The intallation path of the Octave should be C:\Octave\Octave-4.0.3 If not just edit the OCT_HOME variable in the batch file) 
