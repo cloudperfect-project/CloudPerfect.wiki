@@ -49,6 +49,7 @@ docker run --rm (name of image) java -jar (name of calculator jar).jar (Provider
 (period e.g(monthly,daily,hourly))
 This command should be run in a periodically manner e.g(every month)
 In linux enviroment this could be done with the help of crontab.
-An Example of this configuration is given in this link.
+An Example of this configuration is given in this link:
+https://github.com/cloudperfect-project/CloudPerfect/tree/master/3ALib/Calculator_Configuration_Example
 
  
