@@ -34,5 +34,5 @@ and the result should be:
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/Mapping_Interference/DocImages/launch.png?raw=true)
 
 ### Run scripts through a batch file
-In the extracted files just double-click the run batch file an the GUI of the tool will be popped-up.
+In the extracted files just double-click the run batch file and the GUI of the tool will be popped-up.
 (The intallation path of the Octave should be C:\Octave\Octave-4.0.3 If not just edit the OCT_HOME variable in the batch file) 
