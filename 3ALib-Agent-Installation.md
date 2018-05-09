@@ -7,7 +7,7 @@ The instructions assume that there is an existing Docker installation in your sy
 The latest version of the 3ALib jar executables (including the source code) can be found at:
 https://github.com/cloudperfect-project/CloudPerfect/tree/master/3ALib/Executable
 
-Each jar file needs to be copied locally and be available for the next phase, whick is the creation of the two different Docker Images.
+Each jar file needs to be copied locally and be available for the next phase, which is the creation of the two different Docker Images.
 One for the Auditoring process and the other for the SLA Calculation process.
 
 
