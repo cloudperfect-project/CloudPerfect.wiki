@@ -28,7 +28,7 @@ docker build -t 3alib .
 
 ## Calculator Image 
 
-For the Calculator Docker Image Creation phase, one needs to start from the baseline Java image to speed up the process. First create a directory with the local 3alib Calculator jar file and the Dockerfile.In the Dockerfile we set the local of the Image with this command (needed for the calculation process) "echo "Europe/Athens" > /etc/timezone make sure to adapt this tomezone to your region.The content of the needed Dockerfile is:
+For the Calculator Docker Image Creation phase, one needs to start from the baseline Java image to speed up the process. First create a directory with the  3alib Calculator jar file and the Dockerfile.In the Dockerfile we set the local timezone of the Image with this command (needed for the calculation process) "echo "Europe/Athens" > /etc/timezone make sure to adapt this timezone to your region.The content of the needed Dockerfile is:
 
 FROM library/openjdk:latest
 RUN echo "Europe/Athens" > /etc/timezone
