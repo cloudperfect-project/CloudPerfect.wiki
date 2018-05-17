@@ -1,16 +1,16 @@
 # Basic Functions
 ## Login
-In the log in page user put their credential in order to access the QoE UI 
+In the log in page, user put their credential in order to access the QoE UI 
 
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/log%20in.PNG?raw=true)
-## Navigatio
-The QoE Ui has a simple interface and every functionality is available at all times in the side bar menu highlighted in red in the image above, and also in the Dashboard page.
+## Navigation
+The QoE Ui has a simple interface and every functionality is available at all times in the sidebar menu highlighted in red in the image above, and also in the Dashboard page.
 
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/navigation.PNG?raw=true)
 # SLA Functions
 This section describes all the functionality QoE Entity regarding the SLA launching and results.
 ## View Results
-In the result section of the QoE UI users are able to browse thought the results of the calculated Availability in the Cloud services they use. These results are monthly and also yearly and are separated by the provider the type of service. If there is a violation of the SLA a distinct color variation in a specific result can be seen in the last column of the result table. 
+In the result section of the QoE UI users are able to browse through the results of the calculated Availability in the Cloud services they use. These results are monthly and also yearly and are separated by the provider the type of service. If there is a violation of the SLA a distinct color variation in a specific result can be seen in the last column of the result table. 
 
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/sla%20results.PNG?raw=true)
 ## Tool Controling
@@ -31,3 +31,7 @@ In order to launch a benchmark, users should fill the form with all the appropri
 # Analytics Functions
 QoE UI produces analytics an the benchmark and SLA data gathered, this analysis is delivered to the user in the form of charts and graphs, in order to better depict in a more user-friendly way evaluation of the different providers.
 ## SLA Ranking
+Public Cloud providers SLAs are analyzed and by using a standardized method(ISO 19086-2) they are ranked. The ISO 19086-2 is the family of standards for Cloud computing SLA's, this standardization is used to create a strict schema for describing the SLA strictness of a public provider, in order to be evaluated and compared. In the UI users are also able to get a more personalized ranking based on the needs and nature of their application, by using the switches on page they exclude and include parameters to be evaluated.
+
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/sla%20ranking.PNG?raw=true)
+   
