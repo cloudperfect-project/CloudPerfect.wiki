@@ -1,6 +1,6 @@
 # Basic Functions
 ## Login
-## User Profile
+## Navigatio
 # SLA Functions
 ## View Results
 ## Custom Queries
@@ -12,3 +12,4 @@
 ## Tool Controlling
 
 # Analytics Functions
+## SLA Ranking
