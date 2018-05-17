@@ -14,13 +14,20 @@ In the result section of the QoE UI users are able to browse thought the results
 
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/sla%20results.PNG?raw=true)
 ## Tool Controling
-In the QoE UI users are able to launch easily new SLA evaluators in order to monitor their SLA’s. By filling the form with the appropriate information and credential (depicted below) users are able to launch new SLA evaluators for many big cloud providers such as amazon, Microsoft and google and also launch SLA for custom OpenStack cloud images. Morover users can identify custom availability limits for private contracts.
+In the QoE UI users are able to launch easily new SLA evaluators in order to monitor their SLA’s. By filling the form with the appropriate information and credential (depicted below) users are able to launch new SLA evaluators for many big cloud providers such as Amazon, Microsoft and Google and also launch SLA for custom OpenStack cloud images. Moreover, users can identify custom availability limits for private contracts.
 
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/sla%20launch.PNG?raw=true) 
 # Benchmarking Functions
+This section describes all the functionality QoE Entity regarding the Benchmark launching and results.
 ## View Results
-## Custom Queries
-## Tool Controlling
+Users are able to see all the benchmarks that have been performed in the various cloud providers, all these benchmarks are aggregated and categorized by the provider, service and performed benchmark. In order to perform a full evaluation not only the metrics from the benchmarks are shown in the table but also standardized metrics. By pressing the green plus buttons users are able to see the full results on any given benchmark and also they can use the search bar to find specific benchmarks.
 
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/bench%20results.PNG?raw=true)     
+
+## Tool Controlling
+In order to launch a benchmark, users should fill the form with all the appropriate information. This UI is specially designed to be able to launch benchmarks for various systems. After the user identifies the cloud provider, fields that correspond to the specific provider are shown in the form. When all the information about the system are filled users should specify the interval on which the benchmarks will be executed(every day, month, a specific number of times). Also in this page, there is a dedicated tab for the scheduling of the already configured benchmarks, this functionality allows the user to launch and configure already established benchmarks without the need to configure all the parameters all over again.
+
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/bench%20launch.PNG?raw=true)     
 # Analytics Functions
+QoE UI produces analytics an the benchmark and SLA data gathered, this analysis is delivered to the user in the form of charts and graphs, in order to better depict in a more user-friendly way evaluation of the different providers.
 ## SLA Ranking
