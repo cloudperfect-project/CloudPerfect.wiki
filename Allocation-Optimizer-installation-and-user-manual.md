@@ -1,5 +1,5 @@
 
-**# Installation **
+**# Installation**
 
 The Allocation Optimizer is written in Python 2.7.12. For the installation of required prerequisites and software packages, please follow the instructions below.
 1)   Ubuntu 16.04;
