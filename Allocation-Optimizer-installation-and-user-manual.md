@@ -11,6 +11,8 @@ sudo pip install numpy
 1. Tool input 
 The user should store the time series throughput metrics of the VMs in 2 separate files, one for transmitting and  the other for receiving throughput in the respective host directory. The files should be saved in the following formats, VM1.tx and VM1.rx for VM1. Directories can be named after the hosts. The file should contain only the timestamp and the throughput value and no header. An example of a .rx file has been presented and explained in table 1.
 
+|               |              |
+| ------------- | -------------|
 | 2017-12-09T00:00:00Z | 354.4 |
 | 2017-12-09T00:00:10Z | 248.8 |
 | 2017-12-09T00:00:20Z | 316   |
