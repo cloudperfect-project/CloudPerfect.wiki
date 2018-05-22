@@ -58,6 +58,6 @@ After starting the execution of the source code, a directory called ‘outputfol
 | ------------- | --------------------  | -------------------                                                   |
 | host_      | This file is a list of all throughput values of all VMs running inside a host|  |            
 | hist_      | This file provides the discretised throughput values along with the data rate states | [(array([0,  10, 158, 183,   9,   0,   0,   0,   0,   0]), array([0.,   10000.,   20000.,   30000., 40000., 50000., 60000.,   70000.,   80000.,   90000.,  100000.])),.. |
-| bin_size      | 10 - 10000            | The width of the bins                                                 | 
-| first_bin     | 10 - 10000            | The size of the first bin and the first data rate state.              |
-| x             | 8000000000 or, <10 Gb | The overbooking factor 
+| countervalues_ | It represents the occurrences of the throughput values for the respective  data rate states |      | [array([0.,   10.,  158.,  183.,    9.,    0.,    0.,    0.,    0.,    0.]),.. |
+| probabilities_ | This file carries the probabilities of the throughput values with respect to their data rate states | [array([ 0.,  0.02777778,  0.43888889,  0.50833333,  0.025, 0.,  0.,  0.,  0.,  0.        ]),.. |
+| overlay_ | It provides the data rate states and the overlay output of the probabilities of all VMs in each host for each bandwidth state|  
