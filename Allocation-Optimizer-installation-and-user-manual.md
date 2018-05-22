@@ -22,9 +22,10 @@ The user should store the time series throughput metrics of each VM in 2 separat
 2. Configuration file generation
 The user needs to generate a configuration file named ‘configfile.ini’ in order to select and pass parameters to the source code. The parameters have been described in table 2.
 
-| Parameter     | Range/value (in bit)  |     Explanation     |
-| ------------- | --------------------  | ------------------- |
-| min_edge      | 0                     |
+| Parameter     | Range/value (in bit)  |     Explanation                                                      |
+| ------------- | --------------------  | -------------------                                                  |
+| min_edge      | 0                     | The lower edge of the first bin. The first bin depicts the first     |
+|                                         bandwidth state.                                                     
 | max_edge      | 10000000000           |
 | bin_size      | 10 - 10000            |
 | first_bin     | 10 - 10000            |
