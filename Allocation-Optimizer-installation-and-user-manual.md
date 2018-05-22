@@ -31,10 +31,13 @@ The user needs to generate a configuration file named ‘configfile.ini’ in or
 | x             | 8000000000 or, <10 Gb | The overbooking factor                                                |       
 
 The user should select the parameters and insert them in the ‘config.py’ script. From the command line interface/console, the user then runs ‘config.py’ script to generate the ‘configfile.ini’. The user should run the following command in the console to execute ‘config.py’.
+
 python config.py
+
 
 3. Execution of source code
 After downloading the source code folder from git hub, the user should open the init.py script to insert necessary inputs. The set of inputs that need to be provided to the the script are stated below.
+
 1. configFile = ''/path to the source code directory/name of the configuration file to be
 generated.ini''
 2. cfgInit.createConfig(configFile, insert values to the parameters defined in config.py
