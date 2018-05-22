@@ -24,9 +24,8 @@ The user needs to generate a configuration file named ‘configfile.ini’ in or
 
 | Parameter     | Range/value (in bit)  |     Explanation                                                       |
 | ------------- | --------------------  | -------------------                                                   |
-| min_edge      | 0                     | The lower edge of the first bin. The first bin depicts the first data rate|            
-                                                                                   
-| max_edge      | 10000000000           | m                                                                     |
+| min_edge      | 0                     | The lower edge of the first bin. The first bin depicts the first data rate state |            
+| max_edge      | 10000000000           | The upper edge of the last bin or, the last bandwidth state. It should be equal to the maximum capacity of the host |
 | bin_size      | 10 - 10000            |                                                                       |
 | first_bin     | 10 - 10000            |                                                                       |
 | x             | 8000000000 or, <10 Gb |                                                                       |
