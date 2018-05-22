@@ -6,3 +6,7 @@ sudo apt-get install python
 3)   Install Numpy module :
 sudo apt-get install python-pip  
 sudo pip install numpy
+
+User Manual
+1. Tool input 
+The user should store the time series throughput metrics of the VMs in 2 separate files for transmitting and receiving throughput. The files should be saved in the following formats, VM1.tx and VM1.rx for VM1. format to the respective host directories. Directories can be named after the hosts and their ids.
