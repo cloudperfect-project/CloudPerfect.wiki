@@ -9,7 +9,7 @@ sudo pip install numpy
 
 **# User Manual**
 1. Tool input 
-The user should store the time series throughput metrics of the VMs in 2 separate files, one for transmitting and  the other for receiving throughput in the respective host directory. The files should be saved in the following formats, VM1.tx and VM1.rx for VM1. Directories can be named after the hosts. The file should contain only the timestamp and the throughput value and no header. An example of a .rx file has been presented and explained in table 1.
+The user should store the time series throughput metrics of each VM in 2 separate files, one for transmitting and  the other for receiving throughput in the respective host directory. The files should be saved in the following formats, VM1.tx and VM1.rx for VM1. Directories can be named after the hosts. The file should contain only the timestamp and the throughput value and no header. An example of a .rx file has been presented and explained in table 1.
 
 |                       |        |
 | --------------------- | -------|
@@ -19,6 +19,13 @@ The user should store the time series throughput metrics of the VMs in 2 separat
 | 2017-12-09T00:00:30Z  | 248.8  |
 | 2017-12-09T00:00:40Z  | 248.8  |
 
+2. Configuration file generation
+The user needs to generate a configuration file named ‘configfile.ini’ in order to select and pass parameters to the source code. The parameters have been described in table 2.
 
-
-
+| Parameter     | Range/value (in bit)  |     Explanation     |
+| ------------- | --------------------  | ------------------- |
+| min_edge      | 0                     |
+| max_edge      | 10000000000           |
+| bin_size      | 10 - 10000            |
+| first_bin     | 10 - 10000            |
+| x             | 8000000000 or, <10 Gb |
