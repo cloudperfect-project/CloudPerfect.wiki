@@ -26,6 +26,6 @@ The user needs to generate a configuration file named ‘configfile.ini’ in or
 | ------------- | --------------------  | -------------------                                                   |
 | min_edge      | 0                     | The lower edge of the first bin. The first bin depicts the first data rate state |            
 | max_edge      | 10000000000           | The upper edge of the last bin or, the last bandwidth state. It should be equal to the maximum capacity of the host |
-| bin_size      | 10 - 10000            |                                                                       |
-| first_bin     | 10 - 10000            |                                                                       |
-| x             | 8000000000 or, <10 Gb |                                                                       |
+| bin_size      | 10 - 10000            | The width of the bins                                                 | 
+| first_bin     | 10 - 10000            | The size of the first bin and the first data rate state.              |
+| x             | 8000000000 or, <10 Gb | The overbooking factor                                                |       
