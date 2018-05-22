@@ -29,3 +29,8 @@ The user needs to generate a configuration file named ‘configfile.ini’ in or
 | bin_size      | 10 - 10000            | The width of the bins                                                 | 
 | first_bin     | 10 - 10000            | The size of the first bin and the first data rate state.              |
 | x             | 8000000000 or, <10 Gb | The overbooking factor                                                |       
+
+The user should select the parameters and insert them in the ‘config.py’ script. From the command line interface/console, the user then runs ‘config.py’ script to generate the ‘configfile.ini’. The user should run the following command in the console to execute ‘config.py’.
+python config.py
+
+3. Execution of source code
