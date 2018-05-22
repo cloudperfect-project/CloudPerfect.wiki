@@ -2,8 +2,8 @@ Usage instructions
 
 This tool is intended to be used primarily within the QoE Entity, integrated with the respective front-end in order to control agent operation and aquisition of monitoring reports. Thus , this manual refers primarily to its setup in the Docker Swarm enviroment, the Docker Secrets mechanism,all the required background REST calls and most importantly in the setup and configuration of the Calculator instance of 3ALib which is crucial for the correct aquisition of monitoring reports.
 
-The user manual of the QoE Entity can be found here:
-...
+The user manual of the QoE Entity can be found here:https://github.com/cloudperfect-project/CloudPerfect/wiki/QoE-User-Manual
+
 
 # Configuration options
 The created 3ALib-Auditor Docker image is expected to be used in the Docker Swarm mode and launched via REST calls at the Docker Swarm manager. Following its creation and availability in the local Docker setup, any spawned instances need to be configured through a properties file. The contents include: location and credentials for the link with the backend DB for storing the samples, target cloud service (provider and service name) along with user credentials on that service, region (if applicable) for the cloud provider. 
