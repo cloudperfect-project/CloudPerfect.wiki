@@ -38,7 +38,7 @@ python config.py
 3. Execution of source code
 After downloading the source code folder from git hub, the user should open the init.py script to insert necessary inputs. The set of inputs that need to be provided to the the script are stated below.
 
- 1. configFile = ''/path to the source code directory/name of the configuration file to be
+ 1) configFile = ''/path to the source code directory/name of the configuration file to be
  generated.ini''
- 2. cfgInit.createConfig(configFile, insert values to the parameters defined in config.py
- 3. lfp.setPath(''/path to the monitored network throughput values for each running VM'')
+ 2) cfgInit.createConfig(configFile, insert values to the parameters defined in config.py
+ 3) lfp.setPath(''/path to the monitored network throughput values for each running VM'')
