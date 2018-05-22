@@ -45,3 +45,19 @@ After downloading the source code folder from git hub, the user should open the 
  generated.ini''
  2) cfgInit.createConfig(configFile, insert values to the parameters defined in config.py
  3) lfp.setPath(''/path to the monitored network throughput values for each running VM'')
+
+The user should open a console and go to the directory of the source code. Then the user should type
+the following command in the console to execute the source code.
+
+python __init__.py
+
+4. Tool Output
+After starting the execution of the source code, a directory called ‘outputfolder’ will be created and the results will be stored into that particular folder.  The first 7 output files will be generated for each host. In the name of the files, after ‘_’, comes the host number, for example, host_0, host_1.  The output files have been explained in table 3.
+
+| Output file     | Explanation  |     Example                                                       |
+| ------------- | --------------------  | -------------------                                                   |
+| host_      | This file is a list of all throughput values of all VMs running inside a host|  |            
+| max_edge      | 10000000000           | The upper edge of the last bin or, the last bandwidth state. It should be equal to the maximum capacity of the host |
+| bin_size      | 10 - 10000            | The width of the bins                                                 | 
+| first_bin     | 10 - 10000            | The size of the first bin and the first data rate state.              |
+| x             | 8000000000 or, <10 Gb | The overbooking factor 
