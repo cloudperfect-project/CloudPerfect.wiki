@@ -54,8 +54,8 @@ python __init__.py
 4. Tool Output
 After starting the execution of the source code, a directory called ‘outputfolder’ will be created and the results will be stored into that particular folder.  The first 7 output files will be generated for each host. In the name of the files, after ‘_’, comes the host number, for example, host_0, host_1.  The output files have been explained in table 3.
 
-| Output file     | Explanation  |     Example    |
-| ------------- | --------------------  | ------------------- |
+| Output file     | Explanation                     |     Example    |
+| -------------   | --------------------            | ------------------- |
 | host_ | This file is a list of all throughput values of all VMs running inside a host|     |            
 | hist_ | This file provides the discretised throughput values along with the data rate states | [(array([0,  10, 158, 183,   9,   0,   0,   0,   0,   0]), array([0.,   10000.,   20000.,   30000., 40000., 50000., 60000.,   70000.,   80000.,   90000.,  100000.])),.. |
 | countervalues_ | It represents the occurrences of the throughput values for the respective  data rate states |     [array([0.,   10.,  158.,  183.,    9.,    0.,    0.,    0.,    0.,    0.]),.. |
