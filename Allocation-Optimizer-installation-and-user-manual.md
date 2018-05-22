@@ -57,7 +57,7 @@ After starting the execution of the source code, a directory called ‘outputfol
 | Output file     | Explanation  |     Example                                                       |
 | ------------- | --------------------  | -------------------                                                   |
 | host_      | This file is a list of all throughput values of all VMs running inside a host|  |            
-| max_edge      | 10000000000           | The upper edge of the last bin or, the last bandwidth state. It should be equal to the maximum capacity of the host |
+| hist_      | This file provides the discretised throughput values along with the data rate states | [(array([0,  10, 158, 183,   9,   0,   0,   0,   0,   0]), array([0.,   10000.,   20000.,   30000., 40000., 50000., 60000.,   70000.,   80000.,   90000.,  100000.])),.. |
 | bin_size      | 10 - 10000            | The width of the bins                                                 | 
 | first_bin     | 10 - 10000            | The size of the first bin and the first data rate state.              |
 | x             | 8000000000 or, <10 Gb | The overbooking factor 
