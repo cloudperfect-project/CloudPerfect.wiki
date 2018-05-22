@@ -9,6 +9,7 @@ sudo pip install numpy
 
 **# User Manual**
 1. Tool input 
+
 The user should store the time series throughput metrics of each VM in 2 separate files, one for transmitting and  the other for receiving throughput in the respective host directory. The files should be saved in the following formats, VM1.tx and VM1.rx for VM1. Directories can be named after the hosts. The file should contain only the timestamp and the throughput value and no header. An example of a .rx file has been presented and explained in table 1.
 
 |                       |        |
@@ -20,6 +21,7 @@ The user should store the time series throughput metrics of each VM in 2 separat
 | 2017-12-09T00:00:40Z  | 248.8  |
 
 2. Configuration file generation
+
 The user needs to generate a configuration file named ‘configfile.ini’ in order to select and pass parameters to the source code. The parameters have been described in table 2.
 
 | Parameter     | Range/value (in bit)  |     Explanation                                                       |
@@ -36,6 +38,7 @@ python config.py
 
 
 3. Execution of source code
+
 After downloading the source code folder from git hub, the user should open the init.py script to insert necessary inputs. The set of inputs that need to be provided to the the script are stated below.
 
  1) configFile = ''/path to the source code directory/name of the configuration file to be
