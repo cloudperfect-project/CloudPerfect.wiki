@@ -31,7 +31,9 @@ This section describes all the functionality QoE Entity regarding the Benchmark 
 Users are able to see all the benchmarks that have been performed in the various cloud providers, all these benchmarks are aggregated and categorized by the provider, service and performed benchmark. In order to perform a full evaluation not only the metrics from the benchmarks are shown in the table but also standardized metrics. By pressing the green plus buttons users are able to see the full results on any given benchmark and also they can use the search bar to find specific benchmarks.
 
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/bench%20results.PNG?raw=true)     
+Users are also able to view theri private results by clicking the private result button in the navigation bar. Private results are not agreggated avery row in this tables present a specific run of a benchmark.
 
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/private%20Bench%20results.PNG?raw=true)
 ## Tool Controlling
 In order to launch a benchmark, users should fill the form with all the appropriate information. This UI is specially designed to be able to launch benchmarks for various systems. After the user identifies the cloud provider, fields that correspond to the specific provider are shown in the form. When all the information about the system are filled users should specify the interval on which the benchmarks will be executed(every day, month, a specific number of times). Also in this page, there is a dedicated tab for the scheduling of the already configured benchmarks, this functionality allows the user to launch and configure already established benchmarks without the need to configure all the parameters all over again.
 
