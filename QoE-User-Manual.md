@@ -37,9 +37,15 @@ In order to launch a benchmark, users should fill the form with all the appropri
 
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/bench%20launch.PNG?raw=true)
 In the New version of the QoE users are able to launch a new benchmark more easily and efficiently by using the Benchmark Wizard, which guides the user step by step towards launching a new benchmark. There are three steps in order to launch a new Benchmark through the wizard:
-**Step 1:** 
-**Step 2:**
-**Step 3:**      
+
+**Step 1:** In the first Step Users put the information of the Provider, mainly account information and credential in order to get access to the resources available in their account. There are also some Optional fields in case users want to specify more information for the Bench Launching.
+
+**Step 2:** After the initial input of the users cloudHelper is able to retrieve all the important information for configuring the benchmark. In step 2 users select specific VM image, size, and appropriate network on which the benchmark will be conducted. With these three fields, users are able to launch a new benchmark. Never the less extra(optional) parameters can be added such as security group, the operation system of the VM, etc.  
+
+**Step 3:** The last step in order to launch a new benchmark is to define the specific tool and workload they want to run. Users are able to launch multiple types of tool and workloads to their configuration. If the users wish to run all the workloads of a specific benchmark they can leave the workload section of the configuration empty. Finally, users configure the Scheduler which is responsible for periodically running the benchmarks. Users establish the interval of the benchmark tests and also if they wish to make the benchmarks publicly available or only for private usage.
+
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/Bench_Launch_Wizard.jpg?raw=true)  
+     
 # Analytics Functions
 QoE UI produces analytics an the benchmark and SLA data gathered, this analysis is delivered to the user in the form of charts and graphs, in order to better depict in a more user-friendly way evaluation of the different providers.
 ## SLA Ranking
