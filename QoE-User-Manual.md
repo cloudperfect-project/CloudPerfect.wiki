@@ -53,3 +53,7 @@ Public Cloud providers SLAs are analyzed and by using a standardized method(ISO 
 
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/sla%20ranking.PNG?raw=true)
    
+## Benchmarking Aggregated Analytics
+
+![](https://github.com/cloudperfect/project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/Aggregated_Bench_analytics.PNG?raw=true)
+## Performance VS Cost Evaluation
