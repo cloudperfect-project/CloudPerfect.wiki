@@ -15,7 +15,7 @@ In the result section of the QoE UI users are able to browse through the results
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/sla%20results.PNG?raw=true)
 
 In the same manner, as in SLA results, users are also able in the new version of the QoE to have access to the Scaling monitoring Results.
-Scale results image++++++++++++++++++++++++++ 
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/Scale_results.PNG?raw=true) 
    
 ## Tool Controling
 In the QoE UI users are able to launch easily new SLA evaluators in order to monitor their SLA’s. By filling the form with the appropriate information and credential (depicted below) users are able to launch new SLA evaluators for many big cloud providers such as Amazon, Microsoft and Google and also launch SLA for custom OpenStack cloud images. Moreover, users can identify custom availability limits for private contracts.
@@ -23,8 +23,8 @@ In the QoE UI users are able to launch easily new SLA evaluators in order to mon
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/sla%20launch.PNG?raw=true)
 
 In the New version of the QoE, Users are able to launch scaling auditors in order to monitor if the VM's are scaled on time based on the SLA contract they have conducted with the private IaaS provider. The Specific scaling parameters can be added in the form provided in the QoE and start the Scaling auditor.
-image scaling++++++++++ 
 
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/scale_auditor.PNG?raw=true)
 # Benchmarking Functions
 This section describes all the functionality QoE Entity regarding the Benchmark launching and results.
 ## View Results
