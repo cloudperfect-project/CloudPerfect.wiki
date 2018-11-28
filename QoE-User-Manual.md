@@ -54,6 +54,16 @@ Public Cloud providers SLAs are analyzed and by using a standardized method(ISO 
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/sla%20ranking.PNG?raw=true)
    
 ## Benchmarking Aggregated Analytics
-
+In the latest version of the QoE UI benchmark aggregated analytics were introduced users were able to select specific tools and workloads and get performance statistics for this particular benchmark for all the Cloud Providers and their services. there are four charts produced in the Bench analytics UI. 
+1. Mean metrics 
+2. Deviation of metrics
+3. PVC(Performance of virtual cores) average metrics
+4. PVC Max performance 
 ![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/Aggregated_Bench_analytics.PNG?raw=true)
 ## Performance VS Cost Evaluation
+In the Analytics Sections users are able to get also performance versus cost evaluation analytics. In the filter section users specify the benchmark and workload they are interested in and also if they want results only for a specific provider. Depending on the needs of the Cloud Adopters different cost evaluation may take place. QoE allows the user to specify in what percentage the cost should be taken under consideration(i.e if users require a balanced evaluation the cost percentage radio button should be moved in the 50% value). Also, users can specify hardware filters (number of dedicated CPUs , dedicated RAM size, the maximum number of VMs) in order to get results based and the hardware solutions they require. Statistics produced by the QoE contain results that aggregate the cost per month, cost per CPU hour and cost per VM based on the cost model of every provider.  
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/performance_cost.jpg?raw=true)
+
+As depicted in the Image above in the far right there is an "Edit Cost Model" button. By pressing this button users are able to modify the cost model for every provider and every service of the provider for this specific QoE account.
+
+![](https://github.com/cloudperfect-project/CloudPerfect/blob/master/files/QoE%20WIKI%20Images/CostModelPNG.PNG?raw=true) 
